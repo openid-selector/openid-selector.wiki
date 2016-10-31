@@ -5,7 +5,7 @@ This is a simple **Javascript OpenID Selector**. It has been designed so that us
 > _**The FAQ isn't complete yet.**_<br />
 > Take a look at the [FAQ](3.-FAQ) if you’d like to integrate OpenID Selector with [Facebook](https://www.facebook.com/), [Twitter](https://twitter.com/) or [LinkedIn](https://www.linkedin.com/).
 
-A demo based on [JQuery](http://jquery.com/) is available *[here](//openid-selector.github.io/demos/demo.html)*. A demo based on [MooTools](http://mootools.net/) rather than JQuery is available *[here](//openid-selector.github.io/demos/demo-mootools.html)*. A demo based on [Prototype](http://prototypejs.org/) is also *[available](//openid-selector.github.io/demos/demo-prototype.html)*. A Google Closure version is available *[here](//openid-selector.github.io/demos/demo-closure-compiled.html)* (or check the source for uncompiled version [here](demo-closure-compiled.html).
+A demo based on [JQuery](http://jquery.com/) is available *[here](//openid-selector.github.io/demos/demo.html)*. A demo based on [MooTools](http://mootools.net/) rather than JQuery is available *[here](//openid-selector.github.io/demos/demo-mootools.html)*. A demo based on [Prototype](http://prototypejs.org/) is also *[available](//openid-selector.github.io/demos/demo-prototype.html)*. A Google Closure version is available in *[repository](//github.com/openid-selector/openid-selector/blob/master/demo-closure.html)*.
 
 ### Features include:
   * Provider buttons could be easily added and removed.
@@ -14,7 +14,7 @@ A demo based on [JQuery](http://jquery.com/) is available *[here](//openid-selec
   * Works with any OpenID library since it is just HTML and Javascript.
   * Minimal CSS styling so you can easily customise the login box.
   * CSS sprites.
-  * Internationalization support: [Russian](//yukoff.github.io/openid-selector/demo-ru.html), [Ukrainian](//yukoff.github.io/openid-selector/demo-uk.html), German, Japanese translations. French, Chinese (Simplified and Traditional) and Vietnamese translations are available ~~in SVN trunk (FIXME)~~.
+  * Internationalization support: demos for [Russian](//openid-selector.github.io/demos/demo-ru.html), [Ukrainian](//openid-selector.github.io/demos/demo-uk.html), Chinese ([Simplified](//openid-selector.github.io/demos/demo-zh_CN.html) and [Traditional](//openid-selector.github.io/demos/demo-zh_TW.html)) translations. [German](//github.com/openid-selector/openid-selector/blob/master/js/openid-de.js), [French](//github.com/openid-selector/openid-selector/blob/master/js/openid-fr.js), [Japanese](//github.com/openid-selector/openid-selector/blob/master/js/openid-jp.js) and [Vietnamese](//github.com/openid-selector/openid-selector/blob/master/js/openid-vi.js) translations are available in repository.
 
 ### Tested and working with:
   * Firefox 3.0, 3.6
