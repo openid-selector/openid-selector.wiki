@@ -2,7 +2,7 @@
 
 This is a simple **Javascript OpenID Selector**. It has been designed so that users do not even need to know what OpenID is to use it, they simply select their account by a recognizable logo.
 
-> _**The FAQ isn't complete yet.**_<br />
+> _**The FAQ isn’t complete yet.**_<br />
 > Take a look at the [FAQ](3.-FAQ) if you’d like to integrate OpenID Selector with [Facebook](https://www.facebook.com/), [Twitter](https://twitter.com/) or [LinkedIn](https://www.linkedin.com/).
 
 A demo based on [JQuery](http://jquery.com/) is available *[here](//openid-selector.github.io/demos/demo.html)*. A demo based on [MooTools](http://mootools.net/) rather than JQuery is available *[here](//openid-selector.github.io/demos/demo-mootools.html)*. A demo based on [Prototype](http://prototypejs.org/) is also *[available](//openid-selector.github.io/demos/demo-prototype.html)*. A Google Closure version is available in *[repository](//github.com/openid-selector/openid-selector/blob/master/demo-closure.html)*.
